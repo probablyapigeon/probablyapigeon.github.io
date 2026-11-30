@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kiersten Lynd&rsquo;s portfolio traces mathematical art, the Lonks, and XEMBRA through visual studies, simulations, and adaptive agents.">
+  <meta name="description" content="Kiersten Lynd&rsquo;s portfolio of mathematical art and Glassbox Lonk, a local artificial-life project studying language grounding, interpretable decisions, and emergent behavior.">
   <meta name="theme-color" content="#07090d">
   <title>Kiersten Lynd — Math Art, Lonks &amp; XEMBRA</title>
   <link rel="preconnect" href="https://avatars.githubusercontent.com">
@@ -34,8 +34,8 @@
         <h1 id="hero-title">The math art <em>learned</em> <em>to tick.</em></h1>
         <p class="hero-intro">I drew fractal lattices, vector fireworks, and points pulled toward black holes. Then I gave their states names. This is how those pictures became the Lonks and XEMBRA.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#math-art">See the art <span aria-hidden="true">&darr;</span></a>
-          <a class="button button-quiet" href="#journey">Read the story</a>
+          <a class="button button-primary" href="#lonk-experiments">See the Lonk experiments <span aria-hidden="true">&darr;</span></a>
+          <a class="button button-quiet" href="#math-art">See the art</a>
         </div>
       </div>
 
@@ -73,6 +73,34 @@
             <input id="memory" type="range" min="0" max="1" value="0.66" step="0.01">
           </label>
         </div>
+      </div>
+    </section>
+
+    <section class="section glass-box" id="lonk-experiments" aria-labelledby="lonk-experiments-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">GLASSBOX LONK</p><h2 id="lonk-experiments-title">What did a Lonk learn?</h2></div>
+        <p>I build little agents to study how words get grounded, how internal state shapes decisions, and which behaviors hold up against a control. The core Lonks run locally without an LLM or external API.</p>
+      </div>
+      <p class="glass-intro">I started by wondering whether the laws of thermodynamics could tell me anything about emotion. That led me to simulate affect and build a Scope so I could see changes inside an agent. Now I can replay a decision, swap one learned association or preference, and see what changes.</p>
+      <div class="glass-grid">
+        <article class="glass-card">
+          <h3>One Lonk teaches another a route word</h3>
+          <p>In a standalone experiment, a scripted Jarvis teacher coins two labels and demonstrates their routes. Plink learns the associations and uses them on new maps. He chooses correctly on <strong>1,024 of 1,024</strong> held-out trials, compared with <strong>555 of 1,024</strong> after shuffling the training labels. Swapping the learned associations flips every choice.</p>
+          <a href="https://github.com/probablyapigeon/GLASSBOX_LONK#teaching-a-coined-route-word-to-another-learner">Run the route-word experiment</a>
+        </article>
+        <article class="glass-card">
+          <h3>A learned preference changes a choice</h3>
+          <p>I swapped only Jarvis&rsquo;s learned preference table while keeping the saved world, neural weights, and random draws fixed. That changed <strong>54 of 20,000</strong> decisions in one saved situation. In the earlier anxiety replay, shuffled rewards produced the same actions even as some internal learning traces diverged.</p>
+          <a href="https://github.com/probablyapigeon/GLASSBOX_LONK#learned-preferences-can-change-later-choices">Read the matched replay results</a>
+        </article>
+      </div>
+      <figure class="lonk-evidence">
+        <a href="art/glassbox-lonk-route-word-evidence.png"><img src="art/glassbox-lonk-route-word-evidence.png" width="1700" height="884" loading="lazy" alt="Correct routes on held-out forks. Original demonstrations: 1,024 of 1,024. Shuffled labels: 555 of 1,024. Learned associations swapped: zero of 1,024."></a>
+        <figcaption>The standalone teaching experiment uses supplied route features and a scripted teacher. Shared words emerging during ordinary play are an open question.</figcaption>
+      </figure>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://github.com/probablyapigeon/GLASSBOX_LONK">Code and reproducible experiments</a>
+        <a class="button button-quiet" href="https://github.com/probablyapigeon/psychophysical_oscilloscope_lonk">Explore the Scope</a>
       </div>
     </section>
 
