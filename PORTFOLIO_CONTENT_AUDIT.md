@@ -24,3 +24,7 @@ The new pages use the public pseudonym and link only to the public GitHub profil
 New: `engineering.html`, `research.html`, `art.html`, `demos.html`, `about.html`, `contact.html`, six `projects/*.html`, `lab.css`, `favicon.svg`, `legacy-hash.js`, `legacy.html`, `build_portfolio.py`, `verify_site.py`, `assets/`, `demos/scope/`, `preview-screenshots/`, this audit, and `WEBSITE_TESTING_REPORT.md`. Updated: `index.html`, `README.md` and `portfolio.css` (a legacy return link). The old landing-page HTML is preserved, with privacy substitutions, at `legacy.html`. No existing artwork or XC example was deleted.
 
 The Scope screenshot was included for review in this portfolio branch. GitHub Pages production deploys from `main`; a branch push alone does not update the production site.
+
+## Reconciliation with newer main-branch artwork
+
+Before the approved merge, the portfolio was reconciled with later public updates on `main`. The refreshed legacy page preserves the newer Glassbox evidence section and all 14 original gallery entries. The main gallery now links to and embeds those works, including the locally hosted Fractal Algebra Lab and Gaussian / Sobolev manifold; the other hosted interactive pieces continue to depend on their original external services. Historic `/#math-art`, `/#journey` and `/#lonk-experiments` fragments redirect to the corresponding legacy sections. The original public identity and contact substitutions also apply to the refreshed legacy page.

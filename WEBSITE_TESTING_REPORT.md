@@ -17,3 +17,10 @@ Local preview: `http://127.0.0.1:8765/` (Python standard-library HTTP server bou
 In-app browser screenshot capture repeatedly timed out; native Chrome supplied the screenshots instead. The bundled `assets/scope.png` is an existing project screenshot, not a screenshot of this portfolio. Full browser compatibility, pixel-level accessibility, performance profiling, and all features of the original artwork remain incompletely verified. Basic legacy controls and Scope simulation were exercised as described above.
 
 The original operator-field animation already responds to reduced-motion settings; the static Scope copy now starts paused when reduced motion is requested. A complete assistive-technology and contrast audit has not been performed. These checks were performed against the local preview before any deployment or merge.
+
+## Merge reconciliation checks
+
+- `python build_portfolio.py` and `python verify_site.py` were rerun after incorporating later `main` artwork: 17 HTML pages and 249 local references were checked, with zero reported errors; 33 external URLs were identified, not individually verified by this command.
+- `node --check` passed for the restored Fractal Algebra Lab JavaScript, legacy redirect script and original portfolio JavaScript.
+- The locally hosted Fractal Algebra Lab and Gaussian / Sobolev manifold each loaded in the browser with a canvas and controls; the browser reported no errors for those views. This is a smoke test, not a full interaction or visual-accuracy audit.
+- The original gallery also includes externally hosted interactive works, whose availability and behavior were not fully retested during reconciliation.

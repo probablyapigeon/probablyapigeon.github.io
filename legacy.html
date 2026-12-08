@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="probablyapigeon builds inspectable experiments, adaptive agents, and mathematical instruments through XEMBRA and XC.">
+  <meta name="description" content="probablyapigeon&rsquo;s portfolio of mathematical art and Glassbox Lonk, a local artificial-life project studying language grounding, interpretable decisions, and emergent behavior.">
   <meta name="theme-color" content="#07090d">
-  <title>probablyapigeon — XEMBRA, XC & living systems</title>
+  <title>probablyapigeon — Math Art, Lonks &amp; XEMBRA</title>
   <link rel="preconnect" href="https://avatars.githubusercontent.com">
   <link rel="stylesheet" href="portfolio.css">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -18,7 +18,9 @@
       <span>probablyapigeon</span>
     </a>
     <nav aria-label="Primary navigation">
-      <a href="#work">Work</a>
+      <a href="#math-art">Math art</a>
+      <a href="#journey">The story</a>
+      <a href="#work">Projects</a>
       <a href="#glass-box">Glass-box agents</a>
       <a href="#lab">Live lab</a>
       <a href="#about">About</a>
@@ -30,18 +32,13 @@
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Independent systems researcher · creative technologist</p>
-        <h1 id="hero-title">I follow strange questions until they become <em>math,</em> <em>code,</em> and things you can touch.</h1>
-        <p class="hero-intro">I’m <strong>probablyapigeon</strong>. I build inspectable experiments about memory, order, adaptation, agency, and meaning. My work lives between dynamical systems, experimental software, and luminous mathematical art.</p>
+        <p class="eyebrow">probablyapigeon &middot; probablyapigeon</p>
+        <h1 id="hero-title">The math art <em>learned</em> <em>to tick.</em></h1>
+        <p class="hero-intro">I drew fractal lattices, vector fireworks, and points pulled toward black holes. Then I gave their states names. This is how those pictures became the Lonks and XEMBRA.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore the projects <span aria-hidden="true">↓</span></a>
-          <a class="button button-quiet" href="https://github.com/probablyapigeon">Say hello</a>
+          <a class="button button-primary" href="#lonk-experiments">See the Lonk experiments <span aria-hidden="true">&darr;</span></a>
+          <a class="button button-quiet" href="#math-art">See the art</a>
         </div>
-        <dl class="mini-stats" aria-label="Research principles">
-          <div><dt>01</dt><dd>Make state explicit</dd></div>
-          <div><dt>02</dt><dd>Test order effects</dd></div>
-          <div><dt>03</dt><dd>Keep claims falsifiable</dd></div>
-        </dl>
       </div>
 
       <div class="hero-instrument" aria-label="Interactive operator field">
@@ -81,10 +78,140 @@
       </div>
     </section>
 
-    <section class="ticker" aria-label="Areas of inquiry">
-      <div class="ticker-track">
-        <span>NON-COMMUTATIVITY</span><i>✦</i><span>MEMORY</span><i>✦</i><span>SEMANTIC COMPRESSION</span><i>✦</i><span>DYNAMICAL SYSTEMS</span><i>✦</i><span>INTERPRETABLE AGENTS</span><i>✦</i><span>GENERATIVE ART</span>
+    <section class="section glass-box" id="lonk-experiments" aria-labelledby="lonk-experiments-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">GLASSBOX LONK</p><h2 id="lonk-experiments-title">What did a Lonk learn?</h2></div>
+        <p>I build little agents to study how words get grounded, how internal state shapes decisions, and which behaviors hold up against a control. The core Lonks run locally without an LLM or external API.</p>
       </div>
+      <p class="glass-intro">I started by wondering whether the laws of thermodynamics could tell me anything about emotion. That led me to simulate affect and build a Scope so I could see changes inside an agent. Now I can replay a decision, swap one learned association or preference, and see what changes.</p>
+      <div class="glass-grid">
+        <article class="glass-card">
+          <h3>One Lonk teaches another a route word</h3>
+          <p>In a standalone experiment, a scripted Jarvis teacher coins two labels and demonstrates their routes. Plink learns the associations and uses them on new maps. He chooses correctly on <strong>1,024 of 1,024</strong> held-out trials, compared with <strong>555 of 1,024</strong> after shuffling the training labels. Swapping the learned associations flips every choice.</p>
+          <a href="https://github.com/probablyapigeon/GLASSBOX_LONK#teaching-a-coined-route-word-to-another-learner">Run the route-word experiment</a>
+        </article>
+        <article class="glass-card">
+          <h3>A learned preference changes a choice</h3>
+          <p>I swapped only Jarvis&rsquo;s learned preference table while keeping the saved world, neural weights, and random draws fixed. That changed <strong>54 of 20,000</strong> decisions in one saved situation. In the earlier anxiety replay, shuffled rewards produced the same actions even as some internal learning traces diverged.</p>
+          <a href="https://github.com/probablyapigeon/GLASSBOX_LONK#learned-preferences-can-change-later-choices">Read the matched replay results</a>
+        </article>
+      </div>
+      <figure class="lonk-evidence">
+        <a href="art/glassbox-lonk-route-word-evidence.png"><img src="art/glassbox-lonk-route-word-evidence.png" width="1700" height="884" loading="lazy" alt="Correct routes on held-out forks. Original demonstrations: 1,024 of 1,024. Shuffled labels: 555 of 1,024. Learned associations swapped: zero of 1,024."></a>
+        <figcaption>The standalone teaching experiment uses supplied route features and a scripted teacher. Shared words emerging during ordinary play are an open question.</figcaption>
+      </figure>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://github.com/probablyapigeon/GLASSBOX_LONK">Code and reproducible experiments</a>
+        <a class="button button-quiet" href="https://github.com/probablyapigeon/psychophysical_oscilloscope_lonk">Explore the Scope</a>
+      </div>
+    </section>
+
+    <section class="section art-archive" id="math-art" aria-labelledby="art-title">
+      <div class="section-heading">
+        <div><h2 id="art-title">Math art</h2></div>
+        <p>Explore each piece directly in the gallery. Drag, play, or change the controls. Use the instruments' audio controls to turn on sound.</p>
+      </div>
+      <div class="art-grid">
+        <article class="art-piece">
+          <h3>Spinor Garden</h3>
+          <iframe class="art-frame" title="Spinor Garden" src="https://spinor-garden-kiers.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>A recursive shape-morphing musical browser game.</p>
+          <a class="art-link" href="https://spinor-garden-kiers.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>FORGE ∞ — Living Mathematical Instrument</h3>
+          <iframe class="art-frame" title="FORGE ∞ — Living Mathematical Instrument" src="https://forge-infinity-studio.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>Formula Forge × EMERGENCE: editable equations, playable morphing, recursive memory, and reproducible XEMBRA experiments.</p>
+          <a class="art-link" href="https://forge-infinity-studio.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>NOESIS</h3>
+          <iframe class="art-frame" title="NOESIS" src="https://noesis-field.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>An interactive hermetic field of fluid light, mathematical geometry, and flowing words.</p>
+          <a class="art-link" href="https://noesis-field.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>NOESIS · Experiment 001</h3>
+          <iframe class="art-frame" title="NOESIS · Experiment 001" src="https://noesis-experiment-001.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>The original living fluid-and-light thought field: stir currents, synthesize concepts, and balance order with chaos.</p>
+          <a class="art-link" href="https://noesis-experiment-001.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>Formula Forge</h3>
+          <iframe class="art-frame" title="Formula Forge" src="https://formula-forge-lab.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>Interactive mathematical surfaces and hyperspace explorer</p>
+          <a class="art-link" href="https://formula-forge-lab.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>Dimension Compression — Formula Forge</h3>
+          <iframe class="art-frame" title="Dimension Compression — Formula Forge" src="https://dimension-compression-forge.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>A standalone recreation of your Sekai Formula Forge: neon parametric geometry, 1D–12D projections, and creative shape chains.</p>
+          <a class="art-link" href="https://dimension-compression-forge.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>Markov Manifold</h3>
+          <iframe class="art-frame" title="Markov Manifold" src="https://morphing-markov-manifold.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>An interactive probability sculpture. Morph stochastic matrices and explore their evolving geometry.</p>
+          <a class="art-link" href="https://morphing-markov-manifold.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>Gaussian Sobolev · Pulse</h3>
+          <iframe class="art-frame" title="Gaussian Sobolev · Pulse" src="https://gaussian-sobolev-pulse.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>Interactive Gaussian-weighted harmonic surface simulation</p>
+          <a class="art-link" href="https://gaussian-sobolev-pulse.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>Lorenz-ahedron</h3>
+          <iframe class="art-frame" title="Lorenz-ahedron" src="https://lorenz-ahedron.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>An interactive Lorenz flow sculpture with time echoes, twisting geometry, and luminous trails.</p>
+          <a class="art-link" href="https://lorenz-ahedron.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>EMERGENCE — Graphics playground</h3>
+          <iframe class="art-frame" title="EMERGENCE — Graphics playground" src="https://emergence-studio.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>probablyapigeon’s interactive generative graphics playground: flowing particles, cellular automata, fractals, and symbolic textures.</p>
+          <a class="art-link" href="https://emergence-studio.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>FIELDWORK — XEMBRA Graphics Lab</h3>
+          <iframe class="art-frame" title="FIELDWORK — XEMBRA Graphics Lab" src="https://fieldwork.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>A hands-on playground for particle fields, cellular automata, and recursive fractals.</p>
+          <a class="art-link" href="https://fieldwork.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>OBAE · Operator Lab</h3>
+          <iframe class="art-frame" title="OBAE · Operator Lab" src="https://obae-operator-lab.probablyapigeon.chatgpt.site" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>Interactive 3D operator-based agency model with persona, volition, projection and order comparison.</p>
+          <a class="art-link" href="https://obae-operator-lab.probablyapigeon.chatgpt.site" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>Fractal Algebra Lab</h3>
+          <iframe class="art-frame" title="Fractal Algebra Lab" src="art/fractal/index.html" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>Pan, zoom, and tune six algebra-inspired fractal rules.</p>
+          <a class="art-link" href="art/fractal/index.html" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="art-piece">
+          <h3>Gaussian / Sobolev</h3>
+          <iframe class="art-frame" title="Gaussian / Sobolev" src="art/manifold.html" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          <p>Drag to orbit and adjust Gaussian width, smoothing, and morph.</p>
+          <a class="art-link" href="art/manifold.html" target="_blank" rel="noopener">Open in a new tab <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section journey" id="journey" aria-labelledby="journey-title">
+      <div class="section-heading">
+        <div><h2 id="journey-title">I never left the math art.</h2></div>
+        <p>The same ingredients keep showing up: &Psi; state vectors on a lattice, connections that carry influence, and a loop that feeds the last frame into the next.</p>
+      </div>
+      <ol class="journey-steps">
+        <li><h3>Math art</h3><p>Fractal lattices, vector fireworks, webs of &tau;<sub>ij</sub> connections, and a black-hole transform that pulled points toward a center. I was drawing the shape of a system before I started asking how it would change.</p></li>
+        <li><h3>Dynamics</h3><p>Fluid Observer, the tarot deck, black hole mode, and spinnet gave the pictures rules for what happens next. In the fuzzy tetrahedron study, turning a knob changes the geometry. The art learned to tick.</p></li>
+        <li><h3>Self-reference</h3><p>Spinnet&rsquo;s gates wrote down what they had verified in an append-only record. The system could keep a trace of its own decisions. That raised a question I kept coming back to: what evidence should a system leave when it changes itself?</p></li>
+        <li class="journey-hinge"><h3>When the states got names</h3><p>In the QT-1 / Wet TRON sketches, Xembra 1 and Aura brought sarcastic logic, absurd chaos, and black-hole puns into the same world. Once those states could affect one another, I needed to decide what each one remembered, what it could hear, and how it would change.</p><p>The Lonks gave those questions a society. They learn and share words, form relationships and colonies, and pass culture to their descendants.</p><a href="https://github.com/probablyapigeon/TheLonks">Explore The Lonks &nearr;</a> <a href="https://github.com/probablyapigeon/Lonk-Space">Visit Lonk-Space &nearr;</a> <a href="https://xembra-lonk-trajectory-lab.probablyapigeon.chatgpt.site/">Open the XEMBRA / Lonk Trajectory Lab &nearr;</a></li>
+        <li><h3>XEMBRA</h3><p>The lattice, the edges, and the Ouroboros loop are still there. In this sketch of the update rule, what an agent becomes next depends on its current state, its memory, and what comes in from another agent.</p><p class="journey-equation" aria-label="The next state of agent i is a function of its current state, memory, and input from agent j."><i>s</i><sub>i</sub>(<i>t</i> + 1) = <i>F</i><sub>i</sub>(<i>s</i><sub>i</sub>(<i>t</i>), <i>m</i><sub>i</sub>(<i>t</i>), <i>I</i><sub>j&rarr;i</sub>(<i>t</i>))</p><p>Live weight updates make the feedback literal. Gates and append-only records are how I try to keep those changes inspectable.</p><a href="https://github.com/probablyapigeon/connectedxembra">Read the XEMBRA architecture &nearr;</a></li>
+      </ol>
+      <p class="journey-ending">Frame N + 1 is drawn by frame N.</p>
     </section>
 
     <section class="section projects" id="work" aria-labelledby="work-title">
