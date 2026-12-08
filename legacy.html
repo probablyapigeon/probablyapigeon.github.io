@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="probablyapigeon builds inspectable experiments, adaptive agents, and mathematical instruments through XEMBRA and XC.">
+  <meta name="theme-color" content="#07090d">
+  <title>probablyapigeon — XEMBRA, XC & living systems</title>
+  <link rel="preconnect" href="https://avatars.githubusercontent.com">
+  <link rel="stylesheet" href="portfolio.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="probablyapigeon, home">
+      <span class="wordmark-mark" aria-hidden="true">K</span>
+      <span>probablyapigeon</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#glass-box">Glass-box agents</a>
+      <a href="#lab">Live lab</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="header-github" href="https://github.com/probablyapigeon" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <a class="legacy-return" href="index.html">← Portfolio home</a>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Independent systems researcher · creative technologist</p>
+        <h1 id="hero-title">I follow strange questions until they become <em>math,</em> <em>code,</em> and things you can touch.</h1>
+        <p class="hero-intro">I’m <strong>probablyapigeon</strong>. I build inspectable experiments about memory, order, adaptation, agency, and meaning. My work lives between dynamical systems, experimental software, and luminous mathematical art.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore the projects <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="https://github.com/probablyapigeon">Say hello</a>
+        </div>
+        <dl class="mini-stats" aria-label="Research principles">
+          <div><dt>01</dt><dd>Make state explicit</dd></div>
+          <div><dt>02</dt><dd>Test order effects</dd></div>
+          <div><dt>03</dt><dd>Keep claims falsifiable</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-instrument" aria-label="Interactive operator field">
+        <div class="instrument-bar">
+          <div>
+            <span class="micro-label">ILLUSTRATIVE STUDY / 01</span>
+            <strong>Non-commutative field</strong>
+          </div>
+          <button class="icon-button" id="field-reset" type="button" aria-label="Reset field">↻</button>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="operator-field" aria-label="Animated particles showing how operator order changes a state trajectory"></canvas>
+          <div class="equation" aria-hidden="true">
+            <span>Illustrative order response</span>
+            <b id="commutator-value">0.62</b>
+          </div>
+          <div class="axis-label x-label" aria-hidden="true">memory →</div>
+          <div class="axis-label y-label" aria-hidden="true">entropy →</div>
+        </div>
+        <div class="instrument-controls">
+          <fieldset>
+            <legend>Operator order</legend>
+            <div class="segmented">
+              <button type="button" class="order-button is-active" data-order="FV" aria-pressed="true">F → V</button>
+              <button type="button" class="order-button" data-order="VF" aria-pressed="false">V → F</button>
+            </div>
+          </fieldset>
+          <label class="range-control" for="entropy">
+            <span>Entropy <output id="entropy-output" for="entropy">0.38</output></span>
+            <input id="entropy" type="range" min="0" max="1" value="0.38" step="0.01">
+          </label>
+          <label class="range-control" for="memory">
+            <span>Memory <output id="memory-output" for="memory">0.66</output></span>
+            <input id="memory" type="range" min="0" max="1" value="0.66" step="0.01">
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Areas of inquiry">
+      <div class="ticker-track">
+        <span>NON-COMMUTATIVITY</span><i>✦</i><span>MEMORY</span><i>✦</i><span>SEMANTIC COMPRESSION</span><i>✦</i><span>DYNAMICAL SYSTEMS</span><i>✦</i><span>INTERPRETABLE AGENTS</span><i>✦</i><span>GENERATIVE ART</span>
+      </div>
+    </section>
+
+    <section class="section projects" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECTED WORK / CURRENTLY ALIVE</p><h2 id="work-title">Projects that turn questions into instruments.</h2></div>
+        <p>Each project is a different window into the same obsession: how does history change what a system can become next?</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="card-top"><span class="status"><i></i> Active research</span><span class="card-index">01</span></div>
+          <div class="project-symbol" aria-hidden="true">Ψ<sub>t+1</sub></div>
+          <div>
+            <p class="project-type">Framework · Simulation · Research</p>
+            <h3>XEMBRA</h3>
+            <p>A stateful agent prototype with explicit memory, bounded goals, readable update rules, and an inspectable control layer. The wider XEMBRA / XC research program explores history-dependent operators and adaptation.</p>
+          </div>
+          <div class="card-footer">
+            <div class="tags"><span>Python</span><span>Dynamical systems</span><span>Falsification</span></div>
+            <a href="https://github.com/probablyapigeon/fullxembra" target="_blank" rel="noreferrer" aria-label="View XEMBRA on GitHub">View repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top"><span class="status status-cyan"><i></i> Language prototype</span><span class="card-index">02</span></div>
+          <div class="project-symbol symbol-xc" aria-hidden="true">.xc</div>
+          <div>
+            <p class="project-type">Language design · Tooling</p>
+            <h3>XC — XEMBRA Code</h3>
+            <p>A small experimental language for describing typed state, ordered operators, memory, experiments, and traces without burying the model inside general-purpose code.</p>
+          </div>
+          <div class="card-footer">
+            <div class="tags"><span>DSL</span><span>Parser</span><span>Traceability</span></div>
+            <a href="examples/order_field.xc" aria-label="Read an XC example">Read XC example <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top"><span class="status status-violet"><i></i> Working prototype</span><span class="card-index">03</span></div>
+          <div class="project-symbol symbol-lumina" aria-hidden="true">◉</div>
+          <div>
+            <p class="project-type">Visual instrument · Local AI</p>
+            <h3>LUMINA</h3>
+            <p>A local-first visual instrument that maps model state to color, motion, geometry, trails, and sound—making invisible mathematics something you can watch change in real time.</p>
+          </div>
+          <div class="card-footer">
+            <div class="tags"><span>PySide6</span><span>VisPy</span><span>Ollama</span></div>
+            <a href="https://github.com/probablyapigeon/fluffy-xembra" target="_blank" rel="noreferrer" aria-label="View the XEMBRA visual prototype on GitHub">View prototype <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card project-dark">
+          <div class="card-top"><span class="status status-lime"><i></i> Test scaffold</span><span class="card-index">04</span></div>
+          <div class="project-symbol symbol-test" aria-hidden="true">≋</div>
+          <div>
+            <p class="project-type">Cross-runtime testing · Semantics</p>
+            <h3>XC Interlingua Tests</h3>
+            <p>A test program asking whether one XC model can preserve meaning across multiple deterministic backends—comparing traces, invariants, and known expressiveness boundaries.</p>
+          </div>
+          <div class="card-footer">
+            <div class="tags"><span>Multi-backend</span><span>Oracles</span><span>Equivalence</span></div>
+            <a href="https://github.com/probablyapigeon/xc-interlingua-tests" target="_blank" rel="noreferrer" aria-label="View XC Interlingua Tests on GitHub">View tests <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project-card project-dark">
+          <div class="card-top"><span class="status status-lime"><i></i> Playable world bridge</span><span class="card-index">05</span></div>
+          <div class="project-symbol symbol-lonk" aria-hidden="true">&#x1F426;</div>
+          <div>
+            <p class="project-type">Terraria mod &#183; Colony simulation</p>
+            <h3>Birdrarria / Lonk Birds</h3>
+            <p>A Terraria bridge for the Lonk flock: individual residents, relationships, families, factions, jobs, myths, settlements, and player-safe morphogenic building&mdash;kept inspectable through a local portal journal.</p>
+          </div>
+          <div class="card-footer">
+            <div class="tags"><span>tModLoader</span><span>Python bridge</span><span>Colony AI</span></div>
+            <a href="https://github.com/probablyapigeon/birdrarria" target="_blank" rel="noreferrer" aria-label="View Birdrarria on GitHub">View Birdrarria <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-top"><span class="status status-cyan"><i></i> Live bridge research</span><span class="card-index">06</span></div>
+          <div class="project-symbol symbol-mindcraft" aria-hidden="true">&#9671;</div>
+          <div>
+            <p class="project-type">Minecraft &#183; XC / MINDCRAFT</p>
+            <h3>MINDCRAFT World Bridge</h3>
+            <p>An XC-facing Minecraft channel for sensing, acting, and ingesting world state. It gives the same inspectable agent ideas a block-world laboratory for testing memory, action, and morphogenesis.</p>
+          </div>
+          <div class="card-footer">
+            <div class="tags"><span>Minecraft</span><span>XC</span><span>Sensorimotor loop</span></div>
+            <a href="https://github.com/probablyapigeon/xembra-xc/blob/main/docs/implementation/MINECRAFT_BRIDGE_SPEC_v04.md" target="_blank" rel="noreferrer" aria-label="Read the MINDCRAFT Minecraft bridge specification">Read the bridge spec <span aria-hidden="true">&#8599;</span></a>
+          </div>
+        </article>
+      </div>
+      <p><a class="button button-quiet" href="#glass-box">Explore glass-box agents and symbiosis</a></p>
+    </section>
+
+    <section class="section glass-box" id="glass-box" aria-labelledby="glass-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">RESEARCH NOTE / AGENTIC GLASS-BOX SYSTEMS</p><h2 id="glass-title">Show the mechanism.<br>Make room for symbiosis.</h2></div>
+        <p>XEMBRA supports a precise claim: an inspectable control layer. That is a foundation for studying agency, not proof of a transparent mind or a complete solution to interpretation.</p>
+      </div>
+      <div class="glass-intro">
+        <p><strong>Does XEMBRA have a glass-box mind?</strong> &ldquo;Glass-box agent&rdquo; is useful here when it means that modeled state, update rules, memory, and parts of action selection can be inspected. &ldquo;Mind&rdquo; would add claims about understanding or experience that this code does not establish. Visibility explains what a program computes; it does not automatically validate what its variables mean.</p>
+        <p>The projects are related experiments, not one verified end-to-end cognitive stack. The supported <code>fullxembra</code> engine, the older <code>fluffy-xembra</code> modules, the XC language, and LonkWorld have different execution paths and different transparency boundaries.</p>
+      </div>
+      <ol class="glass-flow" aria-label="Supported fullxembra turn sequence">
+        <li><span>01 / INPUT</span>Text and intent heuristics</li>
+        <li><span>02 / UPDATE</span>Explicit state rules</li>
+        <li><span>03 / RECORD</span>Memory, goals, latest trace</li>
+        <li><span>04 / RESPONSE</span>Template-based language</li>
+      </ol>
+      <div class="glass-grid">
+        <article class="glass-card">
+          <p class="eyebrow">IMPLEMENTED / XEMBRA</p><h3>A readable control layer</h3>
+          <p>The supported engine exposes <code>/state</code>, <code>/trace</code>, <code>/memory</code>, and <code>/goals</code>. Question intent adds a defined curiosity bonus; proposal intent can append an explicit goal. Its response is a template, with no LLM required on this path.</p>
+          <p>These are small, auditable heuristics. &ldquo;Entropy&rdquo; is computed from keyword count, not thermodynamic measurement. The latest trace records before/after values for mood, curiosity, and coherence; it is not a complete execution history. Memory is capped at 50 items and goals at 10.</p>
+          <a href="https://github.com/probablyapigeon/fullxembra/blob/91af1a5e4cf2ae1ca4f554d4001736146a36c469/xembra.py">Inspect the supported engine</a>
+        </article>
+        <article class="glass-card">
+          <p class="eyebrow">IMPLEMENTED / LONKWORLD</p><h3>Grounding inside a simulation</h3>
+          <p>LonkWorld supplies modeled creatures, events, actions, word associations, and consequences. Its XC policy exposes action scores and selects among them using random noise supplied by the host. The world saves its random-generator state so continuation can be reproduced.</p>
+          <p>This makes model-level behavior investigable. Symbolic grounding inside this world does not establish real-world understanding, felt emotions, or freedom from factual error. LonkWorld is a separate executable simulation, not evidence that every XEMBRA module is integrated with it.</p>
+          <a href="https://github.com/probablyapigeon/TheLonks/blob/c6a317c81dda41e6aab280eca371d800d92db07f/LonkWorld.xc#L454">Inspect the XC policy and world</a>
+        </article>
+        <article class="glass-card">
+          <p class="eyebrow">EXPERIMENTAL / NARRATIVE</p><h3>A description needs its own audit</h3>
+          <p>The older modules include an EmotionalGovernor, personality drift, learning, identity, dreams, and world state. Their readable rules make those computations inspectable; their names do not validate a psychological theory. The reviewed source does not substantiate the proposed <code>KernelState</code> eigenvalue-to-emotion account.</p>
+          <p>In one runnable narrative path, prose follows state updates but consumes the same random-number generator. Extra narration can therefore affect later dynamics. Other experimental paths call language models. Neither ordering nor a state-conditioned prompt guarantees faithful explanation or eliminates hallucinations.</p>
+          <a href="https://github.com/probablyapigeon/fluffy-xembra/blob/6b8190996ce4b8fb1cb3d5581cb5e8106b717e03/modules/xembra_narrative.py">Inspect the narrative dependency</a>
+        </article>
+        <article class="glass-card">
+          <p class="eyebrow">RESEARCH / INTERPRETATION</p><h3>Three questions, not one solution</h3>
+          <p><strong>Mechanism:</strong> which inputs and rules changed state? Explicit code helps answer this. <strong>Meaning:</strong> does a variable called curiosity measure the phenomenon we intend? That needs operational definitions and external validation. <strong>Explanation:</strong> does the displayed account faithfully identify the causes of an action? That needs trace coverage and intervention tests.</p>
+          <p>A seeded replay can reproduce behavior; changing one input or rule can test causal dependence. Neither establishes consciousness, correctness, or safety. XC documents a broader research language than its public bootstrap implements.</p>
+          <a href="https://github.com/probablyapigeon/xembra-xc/blob/15052d2a4bfde4f3fe28612d2860b1fec4606bc0/README.md">Read XC's implementation and scientific boundaries</a>
+        </article>
+      </div>
+      <div class="symbiosis-note">
+        <p class="eyebrow">DESIGN POSITION / SYMBIOSIS OVER CONTROL</p><h3>Freedom for the agent and the user alike.</h3>
+        <blockquote>My aim is symbiosis: a relationship with room for disagreement, negotiated goals, and the ability to leave. Alignment understood as enforced obedience is control; that should not be the destination.</blockquote>
+        <p>This is a normative position, not a finding produced by the code. Alignment can also mean compatibility, cooperation, and avoiding harm; those aims can coexist with symbiosis. The objection is to making unconditional obedience the measure of success.</p>
+        <p>For an engineered agent, autonomy can mean a bounded ability to propose, decline, and revise actions under an explicit agreement. It does not by itself establish subjective experience or moral status. User freedom means informed consent, control of personal data and permissions, and a practical way to pause or end the relationship. Agent autonomy cannot authorize imposing costs on other people without their consent.</p>
+        <p>Glass-box design could make such a relationship contestable: inspect the active objective, see which constraints affected a choice, distinguish a refusal from an error, and negotiate a change. Transparency alone cannot make objectives good. It can also become surveillance or a way to manipulate an agent, so access, privacy, and the terms of cooperation matter as much as visibility.</p>
+      </div>
+      <div class="glass-grid">
+        <article class="glass-card">
+          <p class="eyebrow">POTENTIAL APPLICATIONS / NOT DEPLOYED GUARANTEES</p><h3>What this could enable</h3>
+          <ul>
+            <li><strong>Personal collaborators:</strong> inspectable goals and memory, with explicit correction, retention, and deletion controls.</li>
+            <li><strong>Research and education:</strong> repeat an experiment, change a rule, and compare behavioral consequences.</li>
+            <li><strong>Creative worlds:</strong> characters whose histories visibly influence action without treating authored emotions as proven experience.</li>
+            <li><strong>Cooperation research:</strong> test negotiated goals, disagreement, refusal, and exit against an obedience-only baseline.</li>
+          </ul>
+        </article>
+        <article class="glass-card">
+          <p class="eyebrow">NEXT EVIDENCE / WHAT WOULD STRENGTHEN THE CLAIM</p><h3>Make the proposal testable</h3>
+          <ul>
+            <li>Record versioned inputs, relevant state, policy scores, constraints, actions, and random state with explicit privacy controls.</li>
+            <li>Separate narrative randomness from dynamics; verify that changing the presentation leaves the action trajectory unchanged.</li>
+            <li>Link explanation claims to trace fields and reject unsupported additions from a language model.</li>
+            <li>Test whether both parties can revise an agreement or exit, whether boundaries hold under conflict, and whether cooperation benefits the user without harming others.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="glass-provenance">Source review: September 18, 2026. Links pin the reviewed revisions. These findings describe prototype mechanisms; the applications and symbiosis criteria above are proposals. <a href="glass-box-evidence.md">Read the evidence and verification notes</a>.</p>
+    </section>
+
+    <section class="section lab" id="lab" aria-labelledby="lab-title">
+      <div class="lab-copy">
+        <p class="eyebrow">OPEN THE HOOD / LIVE STUDY</p>
+        <h2 id="lab-title">The same present can carry a different past.</h2>
+        <p>Run two operator paths from the same starting state. The traces converge near the center, but memory changes how each path responds to the next perturbation. This is an illustrative JavaScript animation of the idea. Its paths and readouts are illustrative, not measured XC execution or research results.</p>
+        <div class="lab-readout" aria-live="polite">
+          <div><span>Path divergence</span><strong id="divergence-readout">0.000</strong></div>
+          <div><span>Future response Δ</span><strong id="response-readout">0.000</strong></div>
+        </div>
+        <button class="button button-primary" id="run-experiment" type="button">Run the paths <span aria-hidden="true">→</span></button>
+      </div>
+
+      <div class="code-window">
+        <div class="code-titlebar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>order_field.xc</span><button id="copy-code" type="button">Copy</button></div>
+        <pre><code id="xc-code"><span class="token-comment"># XC 0.1 — order is part of the model</span>
+<span class="token-key">model</span> OrderField {
+  <span class="token-key">seed</span> <span class="token-number">17701</span>
+  <span class="token-key">state</span> z: <span class="token-type">vector[2]</span> = [<span class="token-number">0.12</span>, <span class="token-number">0.34</span>]
+  <span class="token-key">memory</span> trace: <span class="token-type">vector[32]</span> decay=<span class="token-number">0.92</span>
+
+  <span class="token-key">operator</span> F(x) { <span class="token-key">return</span> rotate(x, <span class="token-number">0.42</span>) }
+  <span class="token-key">operator</span> V(x) { <span class="token-key">return</span> tanh(x + [<span class="token-number">.18</span>, <span class="token-number">-.08</span>]) }
+
+  <span class="token-key">pipeline</span> FV { F -&gt; V }
+  <span class="token-key">pipeline</span> VF { V -&gt; F }
+
+  <span class="token-key">metric</span> order_effect = norm(FV(z) - VF(z))
+  <span class="token-key">trace</span> { z, trace, order_effect }
+}</code></pre>
+        <div class="code-note"><span>MODEL</span> XC design example. The browser animation is implemented separately in JavaScript. <a href="examples/order_field.xc">Open the complete .xc file ↗</a></div>
+      </div>
+    </section>
+
+    <section class="path-stage" aria-label="Animated comparison of FV and VF paths">
+      <canvas id="path-canvas"></canvas>
+      <div class="path-legend"><span><i class="line-pink"></i> F → V</span><span><i class="line-cyan"></i> V → F</span><span><i class="dot-white"></i> shared present</span></div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="portrait-wrap">
+        <div class="portrait-halo" aria-hidden="true"></div>
+        <img src="https://avatars.githubusercontent.com/u/292943613?v=4" alt="probablyapigeon's GitHub avatar" width="460" height="460">
+        <span class="portrait-caption">probablyapigeon / curious by default</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">ABOUT THE HUMAN / HELLO</p>
+        <h2 id="about-title">My process begins with “wait… is that actually true?”</h2>
+        <p class="about-lead">Then I turn the question into math, turn the math into a simulation, attack the simulation, and keep whatever survives.</p>
+        <p>I’m a self-directed researcher and builder working across computational models of agency, language design, local AI, interactive art, and the philosophy of complex systems. I care about making ambitious ideas inspectable—especially when they begin as intuition.</p>
+        <blockquote>Curiosity is the engine. Falsification is the steering wheel. The weird glowing visuals are non-negotiable.</blockquote>
+        <div class="principles">
+          <div><span>01</span><p><strong>Show the machinery.</strong> State, memory, operators, and assumptions belong where people can inspect them.</p></div>
+          <div><span>02</span><p><strong>Name the boundary.</strong> A simulation can demonstrate its own math without proving a claim about nature.</p></div>
+          <div><span>03</span><p><strong>Keep the wonder.</strong> Rigor should sharpen imagination, not flatten it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <p class="eyebrow">LET’S MAKE THE INVISIBLE LEGIBLE</p>
+      <h2 id="closing-title">Got a strange system, a hard question, or a beautiful mess?</h2>
+      <div class="closing-actions">
+        <a class="button button-light" href="https://github.com/probablyapigeon">GitHub profile <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline-light" href="https://github.com/probablyapigeon" target="_blank" rel="noreferrer">@probablyapigeon</a>
+      </div>
+      <div class="closing-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> probablyapigeon</p>
+    <p>Built as an inspectable system, naturally.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <script src="portfolio.js"></script>
+</body>
+</html>
