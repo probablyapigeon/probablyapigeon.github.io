@@ -49,7 +49,7 @@ function chooseTrial(){
 }
 try{
  const read=async p=>{const r=await fetch(p);if(!r.ok)throw Error('Could not load '+p);return r.json();};
- const meta=await read('./agent-manifest.json');
+ const meta=await read('./local-manifest.json');
  const [definition,packed]=await Promise.all([read(meta.networks[0].hocon),read('./evidence-packed.json')]);
  const bytes=Uint8Array.from(atob(packed.gzip_base64), c=>c.charCodeAt(0));
  const evidenceJSON=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();

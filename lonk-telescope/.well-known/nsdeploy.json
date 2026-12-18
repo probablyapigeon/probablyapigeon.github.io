@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "glassbox-lonk",
+      "front_man": "lab_guide",
+      "aliases": [
+        "glassbox-lonk",
+        "lab_guide"
+      ],
+      "url": "glassbox-lonk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "glassbox-lonk"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

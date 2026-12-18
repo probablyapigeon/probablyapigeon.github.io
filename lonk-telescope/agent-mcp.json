@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "glassbox-lonk",
+  "front_man": "lab_guide",
+  "available": false,
+  "reason": "Static build; no public MCP facade."
+}

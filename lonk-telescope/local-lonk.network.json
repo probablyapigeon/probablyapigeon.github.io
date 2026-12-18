@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "name": "glassbox-lonk",
+    "description": "Replay a bounded, local route-word experiment with inspectable learned state."
+  },
+  "tools": [
+    {
+      "name": "plink",
+      "function": {
+        "description": "Run a recorded route-word fork locally.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "seed": {"type": "integer", "minimum": 0, "maximum": 31},
+            "trial": {"type": "integer", "minimum": 0, "maximum": 31},
+            "mode": {"type": "string", "enum": ["paired", "swapped", "shuffled"]}
+          },
+          "required": ["seed", "trial", "mode"],
+          "additionalProperties": false
+        }
+      },
+      "tools": []
+    }
+  ]
+}

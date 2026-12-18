@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Glassbox Lonk Telescope</title><meta name="description" content="Same fork. Same word. Different memory. An interactive causal replay.">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="guide.css"><link rel="agent-manifest" href="agent-manifest.json"></head><body>
 <header class="shell top"><a href="#main" class="wordmark"><span class="optic"></span> GLASSBOX LONK</a><div class="badge">LOCAL BROWSER LAB</div></header>
 <main class="shell" id="main">
 <section class="hero">
@@ -41,7 +41,13 @@
 <div class="scores"><div><strong id="paired">…</strong><span>Original labels</span></div><div><strong id="shuffled">…</strong><span>Shuffled labels</span></div><div><strong id="swapped">…</strong><span>Swapped meanings</span></div></div>
 <p>These are correct selections, not the number of reruns on this page. Each condition used the same 1,024 held-out routes. Swapping the learned meanings reversed every choice in this assay.</p>
 <div class="buttons"><button id="audit" disabled>Check browser against Python</button><a id="source">Pinned source</a><a id="download-evidence" download="glassbox-lonk-python-evidence.json">Download evidence</a></div><p id="audit-result" role="status"></p>
-<details><summary>Methods and scope</summary><p>Jarvis demonstrates route words. Plink counts which properties are higher or lower on the demonstrated route than on the alternative. The strongest unique signal becomes its learned meaning. This browser reimplementation uses the pinned Python evidence for training and test inputs, but recalculates the memory and decision itself. It is not the full DynamicMF runtime, and this test does not establish spontaneous language.</p><p>The local runtime reads a pinned network shape from the <a href="agent-manifest.json">agent manifest</a> and <a href="glassbox-lonk.network.json">network definition</a>. It does not yet implement cross-site execution or full Open Agentic Web conformance.</p></details>
+<details><summary>Methods and scope</summary><p>Jarvis demonstrates route words. Plink counts which properties are higher or lower on the demonstrated route than on the alternative. The strongest unique signal becomes its learned meaning. This browser reimplementation uses the pinned Python evidence for training and test inputs, but recalculates the memory and decision itself. It is not the full DynamicMF runtime, and this test does not establish spontaneous language.</p><p>The manual experiment runs entirely in your browser. The optional Lab Guide is a separate layer. See its <a href="agent-manifest.json">agent manifest</a> and <a href="glassbox-lonk.network.json">network definition</a>. Full contest conformance is not yet independently verified.</p></details>
 </section>
-</main><footer class="shell">An inspectable agent experiment by probablyapigeon · <a href="../">Portfolio</a></footer>
-<script type="module" src="app.mjs"></script></body></html>
+<section class="assistant panel" id="assistant" aria-labelledby="guide-title">
+<p class="kicker">OPTIONAL MODEL-BACKED EXPLAINER</p><h2 id="guide-title">Ask the Lab Guide</h2>
+<p>The guide can run the same read-only fork comparison and explain what it sees. It never chooses Plink’s route.</p>
+<p>Messages and the public experiment trace are sent to the AI provider you select. A provider key may incur its usual charges. The replay above needs no key.</p>
+<p id="assistant-status" role="status">Loading the Lab Guide…</p>
+<div id="agent-app"><div data-ns-slot="header"></div><div class="assistant-panels"><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div><div data-ns-slot="settings"></div></div>
+</section></main><footer class="shell">An inspectable agent experiment by probablyapigeon · <a href="../">Portfolio</a></footer>
+<script type="module" src="app.mjs"></script><script type="module" src="guide.js"></script></body></html>
