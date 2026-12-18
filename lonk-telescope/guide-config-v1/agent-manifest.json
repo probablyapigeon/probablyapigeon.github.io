@@ -1,0 +1,69 @@
+{
+  "brand": "Glassbox Lonk Lab Guide",
+  "networks": [
+    {
+      "name": "glassbox-lonk",
+      "front_man": "lab_guide",
+      "hocon": "./glassbox-lonk.network.json",
+      "description": "Inspect one fork, its remembered cue, and its controlled replay.",
+      "sample_queries": [
+        "Run Plink\u2019s memory swap and explain what changed.",
+        "What does the shuffle control tell us?",
+        "Did this experiment show spontaneous language?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "byok_router": "https://api.otari.ai/api/v1",
+    "mock": false
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": []
+  },
+  "theme": {
+    "primary": "#6247ab"
+  },
+  "actions": {
+    "version": 1,
+    "module": "../site-actions.js",
+    "bridge": "../bridge/action-bridge.html",
+    "agentTools": [
+      "run_lonk_replay"
+    ]
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "public_mcp_facade": false
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "glassbox-lonk",
+    "front_man": "lab_guide",
+    "available": false,
+    "reason": "Static build; no public MCP facade."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "glassbox-lonk",
+        "front_man": "lab_guide",
+        "aliases": [
+          "glassbox-lonk",
+          "lab_guide"
+        ],
+        "url": "glassbox-lonk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  }
+}
