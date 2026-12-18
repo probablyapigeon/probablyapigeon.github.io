@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glassbox Lonk Telescope</title><meta name="description" content="Same fork. Same word. Different memory. An interactive causal replay.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="shell top"><a href="#main" class="wordmark"><span class="optic"></span> GLASSBOX LONK</a><div class="badge">LOCAL BROWSER LAB</div></header>
+<main class="shell" id="main">
+<section class="hero">
+ <p class="kicker">THE LONK TELESCOPE · SEMANTIC LENS</p>
+ <h1>Same fork.<br><strong>Different memory.</strong></h1>
+ <p>Teach Plink two made-up words. Swap what he learned, then watch the same cue send him down a different path.</p>
+</section>
+<p id="error" role="alert" class="error" hidden></p>
+<section class="work" aria-label="Interactive experiment">
+ <article class="panel view">
+  <div class="panelhead"><div><p class="kicker">THE EXPERIMENT</p><h2>Plink at the fork</h2></div><span id="phase" class="badge">LOADING</span></div>
+  <div class="stage">
+  <svg id="map" viewBox="0 0 640 260" role="img" aria-labelledby="map-title">
+   <title id="map-title">Two paths meet at Plink’s starting point.</title>
+   <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#7c8cbc" opacity=".22"/></pattern>
+   <radialGradient id="glow"><stop stop-color="#45347a"/><stop offset="1" stop-color="#111524"/></radialGradient></defs>
+   <rect width="640" height="260" fill="url(#glow)"/><rect width="640" height="260" fill="url(#grid)"/>
+   <path class="route" id="p0" d="M320 210C320 158 145 153 145 68"/>
+   <path class="route" id="p1" d="M320 210C320 158 495 153 495 68"/>
+   <circle class="endpoint" cx="145" cy="68" r="19"/><circle class="endpoint" cx="495" cy="68" r="19"/>
+   <text x="145" y="33">LEFT</text><text x="495" y="33">RIGHT</text>
+   <g id="plink"><circle r="18" fill="#c8b6ff" stroke="#fbf5ff" stroke-width="2"/><ellipse cx="-5" cy="-3" rx="2" ry="3" fill="#130f20"/><ellipse cx="5" cy="-3" rx="2" ry="3" fill="#130f20"/><path d="M-4 4H4L0 9Z" fill="#ffc886"/></g>
+  </svg>
+  <div class="routes"><div id="route0">Left</div><div id="route1">Right</div></div>
+  </div>
+  <p class="result" id="result" role="status" aria-live="polite">Loading the original Python evidence…</p>
+  <div class="buttons"><button id="teach" class="primary" disabled>Teach &amp; run</button><button id="swap" disabled>Swap meanings &amp; replay</button><button id="reset" disabled>Reset</button></div>
+  <div class="selectors"><label>Training seed <select id="seed" disabled></select></label><label>Held-out fork <select id="trial" disabled></select></label><label>Condition <select id="control" disabled><option value="paired">Original labels</option><option value="shuffled">Shuffled labels</option></select></label></div>
+ </article>
+ <aside class="panel telescope">
+  <div class="panelhead"><div><p class="kicker">INSIDE THE AGENT</p><h2>Telescope</h2></div><span class="lens" aria-hidden="true"></span></div>
+  <div id="meter"><p>Run the lesson to inspect Plink’s learned memory.</p></div>
+  <details><summary>Raw decision trace</summary><pre id="raw">No decision yet.</pre></details>
+ </aside>
+</section>
+<section class="evidence panel" aria-labelledby="evidence-title"><p class="kicker">PINNED PYTHON BENCHMARK</p><h2 id="evidence-title">What held up on new forks</h2>
+<div class="scores"><div><strong id="paired">…</strong><span>Original labels</span></div><div><strong id="shuffled">…</strong><span>Shuffled labels</span></div><div><strong id="swapped">…</strong><span>Swapped meanings</span></div></div>
+<p>These are correct selections, not the number of reruns on this page. Each condition used the same 1,024 held-out routes. Swapping the learned meanings reversed every choice in this assay.</p>
+<div class="buttons"><button id="audit" disabled>Check browser against Python</button><a id="source">Pinned source</a><a id="download-evidence" download="glassbox-lonk-python-evidence.json">Download evidence</a></div><p id="audit-result" role="status"></p>
+<details><summary>Methods and scope</summary><p>Jarvis demonstrates route words. Plink counts which properties are higher or lower on the demonstrated route than on the alternative. The strongest unique signal becomes its learned meaning. This browser reimplementation uses the pinned Python evidence for training and test inputs, but recalculates the memory and decision itself. It is not the full DynamicMF runtime, and this test does not establish spontaneous language.</p><p>The local runtime reads a pinned network shape from the <a href="agent-manifest.json">agent manifest</a> and <a href="glassbox-lonk.network.json">network definition</a>. It does not yet implement cross-site execution or full Open Agentic Web conformance.</p></details>
+</section>
+</main><footer class="shell">An inspectable agent experiment by probablyapigeon · <a href="../">Portfolio</a></footer>
+<script type="module" src="app.mjs"></script></body></html>

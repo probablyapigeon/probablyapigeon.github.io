@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "networks": [
+    {
+      "name": "glassbox-lonk",
+      "front_man": "plink",
+      "hocon": "./glassbox-lonk.network.json"
+    }
+  ],
+  "peer_policy": {"default": "deny"}
+}
